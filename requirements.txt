@@ -1,2 +1,5 @@
-gradio
+gradio[oauth]
 requests
+pandas
+openpyxl
+itsdangerous

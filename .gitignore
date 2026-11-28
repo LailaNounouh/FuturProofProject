@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment files and credentials
+.env
+.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Checkpoints and models
+checkpoints/
+*.pt
+*.bin
+*.safetensors
+gemma-function-calling-lora/
+
+# VS Code / IDE settings
+.vscode/
+.idea/
