@@ -33,7 +33,20 @@ This module explores the integration of **Autonomous AI Agents in gaming** using
 
 ---
 
-## 🚀 How to Run
+## 📸 Visual Artifacts & Screenshots
+
+### 1. Pokémon Showdown Arena & AI Thought-Act-Observe HUD
+![Showdown Arena Battle](screenshots/bonus3_showdown_arena_battle.png)
+
+### 2. Tactical Simulation & Heuristic Verification in Terminal
+![Terminal Simulation Output](screenshots/bonus3_terminal_battle_simulator.png)
+
+### 3. Agent Architecture & Function Calling Implementation (VS Code)
+![VS Code Architecture](screenshots/bonus3_vscode_architecture.png)
+
+### 4. Heuristic Decision Engine & Pivoting Workflow
+![Heuristic Decision Workflow](screenshots/bonus3_heuristic_decision_architecture.png)
+
 
 Test the tactical decision engine and scenario simulator locally:
 ```bash
